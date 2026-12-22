@@ -26,7 +26,6 @@
     "@walletconnect/utils": "^2.19.0",
     "date-fns": "^4.1.0",
     "nuxt": "^3.12.3",
-    "nuxt-gtag": "3.0.2",
     "nuxt-typed-router": "3.7.3",
     "pinia": "^2.1.7",
     "prettier": "^2.5.x || 3.x",

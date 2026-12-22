@@ -12,7 +12,6 @@ on:
 env:
   HUSKY: 0
   CI: true
-  NUXT_PUBLIC_GTAG_ID: ${{ secrets.AUTH_SERVER_ANALYTICS_ID }}
 
 jobs:
   build_and_preview:
