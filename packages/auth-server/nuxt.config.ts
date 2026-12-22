@@ -34,7 +34,6 @@ export default defineNuxtConfig({
     "@vueuse/nuxt",
     "radix-vue/nuxt",
     "@nuxtjs/color-mode",
-    "nuxt-gtag",
     "nuxt-typed-router",
   ],
   app: {
